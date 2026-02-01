@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dtvwupqs32smg"]
+
+[ext_resource type="Script" uid="uid://bc5yk31w5sj10" path="res://scenes/character_body_2d.gd" id="1_g2brh"]
+[ext_resource type="Texture2D" uid="uid://ck4lfmmupa75i" path="res://assets/sprites/player/Male_3_Idle0.png" id="1_lj8jo"]
+
+[node name="Player" type="CharacterBody2D" unique_id=1203930982]
+script = ExtResource("1_g2brh")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=362116421]
+position = Vector2(0, -194)
+texture = ExtResource("1_lj8jo")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=556359455]
+polygon = PackedVector2Array(0, -9, -15, -6, -24, 0, -20, 10, 0, 11, 18, 10, 23, 1, 15, -7)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1162824306]
